@@ -1,0 +1,6 @@
+require("plugins.colorscheme")
+require("plugins.telescope")
+require("plugins.treesitter")
+require("plugins.lualine")
+require("plugins.conform")
+require("plugins.blink")

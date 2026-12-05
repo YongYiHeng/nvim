@@ -1,0 +1,21 @@
+vim.pack.add({ "https://github.com/kryptamine/gruber-darker-renaissance" })
+
+require("gruber-darker-renaissance").setup({
+    bold = false,
+
+    italic = {
+        strings = false,
+        comments = false,
+        operators = false,
+        folds = false,
+    },
+
+    invert = {
+        signs = false,
+        tabline = false,
+        visual = false,
+    },
+    transparent = true
+})
+
+vim.cmd.colorscheme("gruber-darker-renaissance")
