@@ -20,4 +20,6 @@ vim.opt.ignorecase = true
 vim.opt.smartcase = true
 vim.opt.hlsearch = true
 vim.opt.incsearch = true
-vim.opt.showmatch = true
+vim.opt.cinoptions = "(0,W4"
+vim.opt.smartindent = true
+vim.opt.cindent = true
