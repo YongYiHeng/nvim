@@ -1,6 +1,7 @@
 vim.pack.add({ "https://github.com/kryptamine/gruber-darker-renaissance" })
+vim.pack.add({ "https://github.com/blazkowolf/gruber-darker.nvim" })
 
-require("gruber-darker-renaissance").setup({
+require("gruber-darker").setup({
     bold = false,
 
     italic = {
@@ -18,4 +19,4 @@ require("gruber-darker-renaissance").setup({
     transparent = true
 })
 
-vim.cmd.colorscheme("gruber-darker-renaissance")
+vim.cmd.colorscheme("gruber-darker")
