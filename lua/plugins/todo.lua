@@ -21,7 +21,7 @@ require("todo-comments").setup({
 --     vim.api.nvim_set_hl(0, "TodoFgTODO", {
 --         fg = "#ff0000",
 --         bg = "NONE",
---         bold = true,
+--         bold = false,
 --         ctermfg = "Red",
 --     })
 -- end

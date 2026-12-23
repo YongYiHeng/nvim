@@ -16,7 +16,7 @@ require("gruber-darker").setup({
         tabline = false,
         visual = false,
     },
-    transparent = true
+    transparent = false
 })
 
 vim.cmd.colorscheme("gruber-darker")

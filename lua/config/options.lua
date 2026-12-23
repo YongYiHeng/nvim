@@ -1,5 +1,6 @@
 --options
 vim.g.loaded_nvim_dir_plugin = 1
+vim.g.loaded_matchparen = 1
 vim.o.number = true
 vim.o.relativenumber = true
 vim.opt.cursorline = true
