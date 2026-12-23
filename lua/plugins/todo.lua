@@ -4,9 +4,11 @@ require("todo-comments").setup({
     merge_keyboards = false,
     keywords = {
         TODO = { color = "todo_red" },
+        NOTE = { color = "note_green" },
     },
     colors = {
         todo_red = { "#ff0000" },
+        note_green = { "#00ff00" },
     },
     highlight = {
         before = "",
@@ -16,18 +18,3 @@ require("todo-comments").setup({
         comments_only = true,
     },
 })
-
--- local function set_todo_red()
---     vim.api.nvim_set_hl(0, "TodoFgTODO", {
---         fg = "#ff0000",
---         bg = "NONE",
---         bold = false,
---         ctermfg = "Red",
---     })
--- end
---
--- set_todo_red()
---
--- vim.api.nvim_create_autocmd("ColorScheme", {
---     callback = set_todo_red,
--- })
